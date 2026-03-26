@@ -29,21 +29,22 @@ Car Maintainance System/
 │   └── FRONTEND_README.md     # Frontend documentation
 │
 └── project/                     # Spring Boot Backend
-    ├── src/
-    │   ├── main/java/com/example/project/
-    │   │   ├── controller/    # REST API endpoints
-    │   │   ├── service/       # Business logic
-    │   │   ├── repository/    # Data access layer
-    │   │   ├── entity/        # JPA entities
-    │   │   ├── dto/           # Data transfer objects
-    │   │   ├── security/      # JWT & Security
-    │   │   ├── config/        # Configuration classes
-    │   │   └── ProjectApplication.java
-    │   └── resources/
-    │       ├── application.properties  # Configuration
-    │       └── db-schema.sql           # Database schema
-    ├── pom.xml                # Maven configuration
-    └── BACKEND_README.md      # Backend documentation
+  ├── src/
+  │   ├── main/java/com/example/project/
+  │   │   ├── controller/    # REST API endpoints
+  │   │   ├── service/       # Business logic
+  │   │   ├── repository/    # Data access layer
+  │   │   ├── entity/        # JPA entities
+  │   │   ├── dto/           # Data transfer objects
+  │   │   ├── security/      # JWT & Security
+  │   │   ├── config/        # Configuration classes
+  │   │   └── ProjectApplication.java
+  │   └── resources/
+  │       ├── application.properties  # Configuration
+  │       └── db-schema.sql           # Database schema
+  ├── pom.xml                # Maven configuration
+  ├── Dockerfile             # Docker build instructions
+  └── BACKEND_README.md      # Backend documentation
 ```
 
 ## 🛠️ Tech Stack
