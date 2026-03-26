@@ -78,6 +78,32 @@ Car Maintainance System/
 
 ### 1. Backend Setup
 
+### 🐳 Run Backend with Docker
+
+You can build and run the backend as a Docker container for easy deployment:
+
+#### Step 1: Build Docker Image
+```bash
+cd "path/to/project"
+docker build -t car-maintenance-backend .
+```
+
+#### Step 2: Run Docker Container
+```bash
+docker run -d -p 8080:8080 --name car-maintenance-backend \
+  -e SPRING_DATASOURCE_URL=jdbc:mysql://<host>:<port>/car_maintenance_db \
+  -e SPRING_DATASOURCE_USERNAME=<your_mysql_user> \
+  -e SPRING_DATASOURCE_PASSWORD=<your_mysql_password> \
+  -e JWT_SECRET=<your_jwt_secret> \
+  car-maintenance-backend
+```
+
+**Notes:**
+- Replace environment variable values as needed for your setup.
+- The backend will be available at [http://localhost:8080](http://localhost:8080).
+- Ensure your MySQL instance is accessible from the container.
+
+
 #### Step 1: Database Setup
 ```bash
 # Open MySQL command line or MySQL Workbench
